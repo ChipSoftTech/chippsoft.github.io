@@ -1,2 +1,3 @@
-# chippsoft.github.io
-Website for ChippSoft.com
+# ChippSoft
+
+The former site redirects visitors to https://chipsofttech.com/.
